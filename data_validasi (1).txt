@@ -1,0 +1,19 @@
+Jumlah duplikasi: 0
+Jumlah missing values: 0
+
+Tipe data kolom:
+OrderID             object
+CustomerID          object
+Gender              object
+Age                  int64
+ProductCategory     object
+PaymentMethod       object
+Quantity             int64
+UnitPrice          float64
+Discount(%)          int64
+PurchaseDate        object
+TotalAmount        float64
+dtype: object
+
+Jumlah kategori produk unik: 8
+Jumlah jenis kelamin unik: 2

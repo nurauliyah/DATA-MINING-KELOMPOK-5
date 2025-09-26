@@ -1,0 +1,3 @@
+Total Transaksi: 1000
+Kategori Produk terbanyak: Electronics
+Jenis Kelamin dengan transaksi terbanyak: Female
